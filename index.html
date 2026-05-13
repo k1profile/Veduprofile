@@ -1,0 +1,213 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeduGaming | Professional Gamer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+        :root {
+            --primary: #00f2ff;
+            --secondary: #7000ff;
+            --bg-dark: #0a0a0c;
+            --card-bg: #16161e;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-header { font-family: 'Orbitron', sans-serif; }
+
+        .neon-text {
+            text-shadow: 0 0 10px rgba(0, 242, 255, 0.5), 0 0 20px rgba(0, 242, 255, 0.3);
+        }
+
+        .glass-card {
+            background: rgba(22, 22, 30, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 242, 255, 0.1);
+        }
+
+        .btn-gradient {
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            transition: opacity 0.3s;
+        }
+
+        .btn-gradient:hover {
+            opacity: 0.9;
+        }
+
+        .copy-toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: black;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            display: none;
+            z-index: 100;
+        }
+
+        .mesh-gradient {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: 
+                radial-gradient(circle at 20% 30%, rgba(112, 0, 255, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 70%, rgba(0, 242, 255, 0.1) 0%, transparent 40%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="mesh-gradient"></div>
+
+    <!-- Navigation -->
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <div class="font-header text-2xl font-bold tracking-tighter text-white">
+            VEDU<span class="text-[#00f2ff]">GAMING</span>
+        </div>
+        <div class="flex gap-6">
+            <a href="https://youtube.com/@vedugaming_official" target="_blank" class="hover:text-[#00f2ff] transition-colors"><i class="fab fa-youtube text-xl"></i></a>
+            <a href="https://discord.gg/2TxsSVRaXX" target="_blank" class="hover:text-[#00f2ff] transition-colors"><i class="fab fa-discord text-xl"></i></a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 px-6 text-center max-w-4xl mx-auto">
+        <div class="mb-6 inline-block py-1 px-4 rounded-full border border-[#00f2ff]/30 bg-[#00f2ff]/10 text-[#00f2ff] text-xs font-bold tracking-widest uppercase">
+            Professional Content Creator
+        </div>
+        <h1 class="font-header text-5xl md:text-7xl font-bold mb-6 neon-text">VEDU GAMING</h1>
+        <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+            Multi-platform gamer, content creator, and community leader. Specializing in high-octane gameplay and creative storytelling.
+        </p>
+        
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+            <a href="https://youtube.com/@vedugaming_official" target="_blank" class="btn-gradient px-8 py-4 rounded-lg font-bold flex items-center gap-2">
+                <i class="fab fa-youtube"></i> Subscribe Now
+            </a>
+            <a href="https://discord.gg/2TxsSVRaXX" target="_blank" class="bg-white/10 hover:bg-white/20 backdrop-blur-md px-8 py-4 rounded-lg font-bold flex items-center gap-2 transition-all">
+                <i class="fab fa-discord"></i> Join Discord
+            </a>
+        </div>
+    </header>
+
+    <!-- Gaming IDs Section -->
+    <section class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="font-header text-3xl font-bold mb-12 text-center">GAMING <span class="text-[#00f2ff]">PROFILES</span></h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Minecraft -->
+            <div class="glass-card p-8 rounded-2xl relative overflow-hidden group">
+                <div class="absolute -right-4 -top-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                    <i class="fas fa-cube text-8xl text-green-500"></i>
+                </div>
+                <h3 class="font-header text-xl mb-4 flex items-center gap-3">
+                    <span class="p-2 bg-green-500/20 rounded-lg text-green-500"><i class="fas fa-cube"></i></span>
+                    Minecraft
+                </h3>
+                <div class="flex justify-between items-center bg-black/40 p-4 rounded-xl">
+                    <span class="text-gray-300 font-mono">VeduGaming</span>
+                    <button onclick="copyToClipboard('VeduGaming', 'Minecraft Username')" class="text-[#00f2ff] hover:text-white transition-colors">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Roblox -->
+            <div class="glass-card p-8 rounded-2xl relative overflow-hidden group">
+                <div class="absolute -right-4 -top-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                    <i class="fas fa-play text-8xl text-red-500"></i>
+                </div>
+                <h3 class="font-header text-xl mb-4 flex items-center gap-3">
+                    <span class="p-2 bg-red-500/20 rounded-lg text-red-500"><i class="fas fa-square"></i></span>
+                    Roblox
+                </h3>
+                <div class="flex justify-between items-center bg-black/40 p-4 rounded-xl">
+                    <span class="text-gray-300 font-mono">VeduGaming</span>
+                    <button onclick="copyToClipboard('VeduGaming', 'Roblox Username')" class="text-[#00f2ff] hover:text-white transition-colors">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Free Fire -->
+            <div class="glass-card p-8 rounded-2xl relative overflow-hidden group">
+                <div class="absolute -right-4 -top-4 opacity-10 group-hover:opacity-20 transition-opacity">
+                    <i class="fas fa-crosshairs text-8xl text-orange-500"></i>
+                </div>
+                <h3 class="font-header text-xl mb-4 flex items-center gap-3">
+                    <span class="p-2 bg-orange-500/20 rounded-lg text-orange-500"><i class="fas fa-crosshairs"></i></span>
+                    Free Fire
+                </h3>
+                <div class="flex justify-between items-center bg-black/40 p-4 rounded-xl">
+                    <span class="text-gray-300 font-mono">4293836429</span>
+                    <button onclick="copyToClipboard('4293836429', 'Free Fire UID')" class="text-[#00f2ff] hover:text-white transition-colors">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Socials Footer -->
+    <footer class="mt-20 py-12 border-t border-white/5 bg-black/50 backdrop-blur-md">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div>
+                <p class="text-gray-500">© 2026 VeduGaming. All rights reserved.</p>
+            </div>
+            <div class="flex gap-4">
+                <a href="https://youtube.com/@vedugaming_official" target="_blank" class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-xl hover:text-red-500">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://discord.gg/2TxsSVRaXX" target="_blank" class="w-12 h-12 rounded-full glass-card flex items-center justify-center text-xl hover:text-indigo-400">
+                    <i class="fab fa-discord"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="toast" class="copy-toast">Copied to clipboard!</div>
+
+    <script>
+        function copyToClipboard(text, label) {
+            const tempInput = document.createElement("input");
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            const toast = document.getElementById('toast');
+            toast.innerText = `${label} Copied!`;
+            toast.style.display = 'block';
+            
+            setTimeout(() => {
+                toast.style.display = 'none';
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
+
+```
